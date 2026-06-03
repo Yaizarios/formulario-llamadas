@@ -1,0 +1,270 @@
+/* Variables de color de tu paleta rosa */
+:root {
+  --bg-pink: #ffc0cb; 
+  --card-bg: #fff0f5; 
+  --primary-pink: #ff69b4; 
+  --primary-pink-hover: #ff1493;
+  --border-color: #ccc;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: var(--bg-pink);
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.container {
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 700px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  box-sizing: border-box;
+}
+
+/* Estilos de Cabecera y Título */
+.header-contenedor {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.imagenes-arriba {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.imagenes-arriba img {
+  max-height: 50px;
+  width: auto;
+}
+
+.titulo-principal {
+  font-size: 18px;
+  color: #444;
+  margin: 0;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+/* --- CONTENEDOR DE PESTAÑAS --- */
+.pestanas-contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #ffccdf;
+  padding-bottom: 0px;
+}
+
+.pestanas-bar {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto; 
+  overflow-y: hidden; 
+  scrollbar-width: none; 
+  padding-bottom: 2px;
+}
+
+.pestanas-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.pestana-tab {
+  background-color: #e0d0d5;
+  border: 1px solid var(--border-color);
+  border-bottom: none;
+  padding: 8px 14px;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.pestana-tab.activa {
+  background-color: var(--card-bg); 
+  border-color: var(--border-color);
+  font-weight: bold;
+  color: #000;
+  margin-bottom: -2px; 
+  padding-bottom: 10px;
+}
+
+.cerrar-pestana {
+  font-weight: bold;
+  color: #999;
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+.cerrar-pestana:hover {
+  color: #ff1493;
+}
+
+#nuevaLlamadaBtn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-bottom: 5px;
+}
+
+#nuevaLlamadaBtn:hover {
+  background-color: #45a049;
+}
+
+/* --- ESTILOS DEL CRONÓMETRO --- */
+.cronometro-contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  background-color: #ffffff;
+  width: 95%;
+  margin: 10px auto;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.cronometro-tiempo {
+  font-family: monospace;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.cronometro-btn {
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  padding: 4px 12px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cronometro-btn:hover {
+  background-color: #5a6268;
+}
+
+.cronometro-btn.pausado {
+  background-color: #4CAF50;
+}
+
+.cronometro-btn.pausado:hover {
+  background-color: #45a049;
+}
+
+/* --- ELEMENTOS DEL FORMULARIO --- */
+.formulario-bloque {
+  display: none; 
+  text-align: center;
+}
+
+.formulario-bloque.activo {
+  display: block; 
+}
+
+.formulario-bloque input {
+  display: block;
+  width: 95%;
+  margin: 10px auto;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.descripcion-div {
+  width: 95%;
+  height: 350px;
+  margin: 15px auto;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  overflow-y: auto;
+  background-color: #ffffff;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.descripcion-div:empty:before {
+  content: "Descripción (puedes pegar imágenes aquí)";
+  color: #aaa;
+  pointer-events: none;
+  display: block;
+}
+
+.descripcion-div img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 5px 0;
+}
+
+/* --- BOTONERA INFERIOR --- */
+.botones-acciones {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.copiarBtn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: var(--primary-pink);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.copiarBtn:hover {
+  background-color: var(--primary-pink-hover);
+}
+
+.limpiarBtn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #6c757d; 
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.limpiarBtn:hover {
+  background-color: #5a6268;
+}
